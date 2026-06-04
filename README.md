@@ -6,6 +6,10 @@ A machine learning project for detecting fraudulent credit card transactions usi
 
 This project implements a fraud detection system using the [Credit Card Fraud Detection Dataset](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud) from Kaggle. The dataset contains transactions made by credit cards in September 2013 by European cardholders, with 492 frauds out of 284,807 transactions (0.172% fraud rate).
 
+## Run in Google Colab
+
+[Open In Colab](https://colab.research.google.com/github/rakshandaphatak/Credit-Card-Fraud-Detection/blob/main/fraud_detection.ipynb#scrollTo=YabsdeJE0ob9)
+
 ## Objectives
 
 - Handle highly imbalanced dataset (99.83% legitimate vs 0.17% fraud)
